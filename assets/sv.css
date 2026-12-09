@@ -35,7 +35,7 @@ code,.mono{font-family:var(--mono);font-size:.88em}
 .note-bar{background:var(--mist);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 .note-bar .wrap{display:flex;gap:6px 20px;flex-wrap:wrap;justify-content:center;padding-block:9px;text-align:center}
 .note-bar b{color:var(--ink);font-weight:600}
-.note-bar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d8a21b;margin-right:7px;vertical-align:1px}
+.note-bar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--leaf);margin-right:7px;vertical-align:1px}
 .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--line)}
 .top nav{display:flex;align-items:center;gap:28px;height:68px}
