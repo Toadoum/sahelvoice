@@ -2,7 +2,7 @@
 Run from the repository root:  python3 tools/build.py"""
 import json, re, html, pathlib, segno
 R = pathlib.Path(__file__).resolve().parent.parent
-V = "202612294"
+V = "202612295"
 part = lambda n, l: (R/f"tools/partials/{n}.{l}.html").read_text(encoding="utf-8")
 LOGO = '<svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>'
 SITE, APP = "https://sahelvoice.app", "https://app.sahelvoice.app"
