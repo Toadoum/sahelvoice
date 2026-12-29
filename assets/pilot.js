@@ -6,6 +6,8 @@
   var L = JSON.parse(f.getAttribute('data-l'));
   var WA = '23566049094', MAIL = 'contact@sahelvoice.app';
   var err = f.querySelector('.err');
+  // the question written on the home page follows the visitor here
+  try { var kept = sessionStorage.getItem('sv_question'), tq = f.querySelector('[name="topic"]'); if (kept && tq && !tq.value) tq.value = kept; } catch(e){}
   function val(name){
     var els = f.querySelectorAll('[name="' + name + '"]');
     if (els.length > 1 || (els[0] && els[0].type === 'checkbox')) {

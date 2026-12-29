@@ -15,27 +15,23 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/fonts.css?v=202611161200">
-<link rel="stylesheet" href="/assets/sv.css?v=202612091000">
+<link rel="stylesheet" href="/assets/sv.css?v=202612294">
+<link rel="stylesheet" href="/assets/home.css?v=202612294">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="note-bar"><div class="wrap">
-  <span><span class="dot" aria-hidden="true"></span>SahelVoice est sur WhatsApp. Pilote gratuit ouvert à&nbsp;4&nbsp;organisations.</span>
-  <span>SahelVoice fait partie du programme <b>AWS Activate</b>.</span>
-</div></div>
 <header class="top">
   <div class="wrap">
     <nav aria-label="Navigation principale">
       <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a>
       <div class="links">
-        <a href="/#fonctionnement">Fonctionnement</a>
-        <a href="/#modeles">Modèles</a>
-        <a href="/#offres">Offres</a>
-        <a href="/#apropos">À propos</a>
-        <a href="/#faq">FAQ</a>
+        <a href="/#fonctionnement">Comment ça marche</a>
+        <a href="/demo/">Démo</a>
+        <a href="/pilote/" aria-current="page">Le pilote</a>
+        <a href="/a-propos/">À propos</a>
         <span class="lsw" role="group" aria-label="Langue"><span aria-current="true">FR</span><a href="/en/pilot/" hreflang="en" lang="en">EN</a></span>
         <a href="https://app.sahelvoice.app/login">Connexion</a>
-        <a class="btn" href="/pilote/">Demander un pilote</a>
+        <a class="btn" href="/pilote/#demande">Demander un pilote</a>
       </div>
     </nav>
   </div>
@@ -49,6 +45,13 @@
     <div class="facts facts-3"><div><b>0 F CFA</b><span>pilote gratuit, 4 organisations</span></div><div><b>4 semaines</b><span>de la préparation au bilan</span></div><div><b>1 enquête</b><span>la vôtre, avec vos participants</span></div></div>
   </div>
 </section>
+
+  <section id="demande" style="padding-top:0"><div class="wrap"><div class="pform-top"><h2>Dites-nous ce que vous voulez savoir.</h2>
+<p class="intro" style="margin-bottom:26px">Quatre réponses suffisent. Le message part depuis votre WhatsApp ou votre email, et vous pouvez le relire avant de l'envoyer.</p><form class="pform" id="pform" data-l="{&quot;title&quot;: &quot;Demande de test pilote SahelVoice&quot;, &quot;subject&quot;: &quot;Demande de test pilote&quot;, &quot;missing&quot;: &quot;Merci de remplir les champs en rouge (et au moins un moyen de vous joindre).&quot;, &quot;fields&quot;: [[&quot;org&quot;, &quot;Organisation&quot;], [&quot;type&quot;, &quot;Type&quot;], [&quot;name&quot;, &quot;Contact&quot;], [&quot;phone&quot;, &quot;WhatsApp / tél.&quot;], [&quot;email&quot;, &quot;Email&quot;], [&quot;topic&quot;, &quot;Sujet&quot;], [&quot;audience&quot;, &quot;Participants&quot;], [&quot;size&quot;, &quot;Nombre&quot;], [&quot;langs&quot;, &quot;Langues&quot;], [&quot;when&quot;, &quot;Début souhaité&quot;], [&quot;questionnaire&quot;, &quot;Questionnaire&quot;], [&quot;msg&quot;, &quot;Message&quot;]]}" onsubmit="return false" novalidate><div class="grid2"><div class="f"><label for="org">Organisation</label><input id="org" name="org" required autocomplete="organization"></div><div class="f"><label for="name">Votre nom et fonction</label><input id="name" name="name" required autocomplete="name"></div><div class="f"><label for="phone">WhatsApp ou téléphone <span class="opt">(l'un des deux)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+235 …"></div><div class="f"><label for="email">Email <span class="opt">(l'un des deux)</span></label><input id="email" name="email" type="email" autocomplete="email"></div></div><div class="f"><label for="topic">Que voulez-vous demander aux gens ?</label><textarea id="topic" name="topic" required placeholder="Une question ou un sujet suffit. Exemple : les ménages ont-ils reçu tout le kit ?"></textarea></div><details class="more"><summary>Ajouter des détails (facultatif)</summary><div class="grid2"><div class="f"><label for="type">Type d'organisation</label><select id="type" name="type"><option value="">Choisir…</option><option>ONG ou agence internationale</option><option>Entreprise ou commerce</option><option>Institution publique</option><option>Association</option><option>Université ou recherche</option><option>Autre</option></select></div><div class="f"><label for="size">Nombre de participants</label><select id="size" name="size"><option value="">Choisir…</option><option>Moins de 50</option><option>50 à 200</option><option>200 à 1 000</option><option>Plus de 1 000</option><option>Je ne sais pas encore</option></select></div><div class="f"><label for="audience">Qui doit répondre ?</label><input id="audience" name="audience" placeholder="ex. ménages bénéficiaires à Abéché"></div><div class="f"><label for="when">Quand souhaitez-vous commencer ?</label><select id="when" name="when"><option value="">Choisir…</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Plus tard, à définir</option></select></div><div class="f"><label for="form">Avez-vous déjà un questionnaire ?</label><select id="form" name="questionnaire"><option value="">Choisir…</option><option>Oui, en XLSForm (KoBo ou ODK)</option><option>Oui, en Word ou sur papier</option><option>Pas encore</option></select></div></div><fieldset><legend>Langues des participants</legend><div class="checks"><label><input type="checkbox" name="langs" value="Français" checked> Français</label><label><input type="checkbox" name="langs" value="Arabe tchadien"> Arabe tchadien</label><label><input type="checkbox" name="langs" value="Ngambay"> Ngambay</label><label><input type="checkbox" name="langs" value="Autre"> Autre</label></div><p class="help" style="margin-top:6px">Le français est disponible aujourd'hui. Dites-nous si vos participants parlent d'autres langues.</p></fieldset><div class="f"><label for="msg">Autre chose à nous dire <span class="opt">(facultatif)</span></label><textarea id="msg" name="msg" placeholder="Contexte, zone, contraintes…"></textarea></div></details><label class="consent"><input type="checkbox" name="consent" required> <span>J'accepte que SahelVoice utilise ces informations pour me recontacter au sujet de ce pilote.</span></label><div class="send"><button type="button" class="btn wa">Envoyer par WhatsApp</button><button type="button" class="btn mail">Envoyer par email</button></div>
+        <p class="err" role="alert"></p>
+        <p class="help">Rien n'est enregistré sur ce site : le message part depuis votre WhatsApp ou votre messagerie, et vous pouvez le relire avant de l'envoyer.</p>
+      </form></div>
+<div class="selfopen"><h3>Vous préférez commencer seul ?</h3><p>Demandez directement un espace sur la plateforme. Nous l’ouvrons en général sous 24 h, puis un guide vous accompagne. <a href="https://app.sahelvoice.app/rejoindre">Créer votre espace</a></p></div></div></section>
 
   <section id="deroule">
     <div class="wrap">
@@ -68,43 +71,7 @@
     </div>
   </section>
 
-  <section id="demande" style="padding-top:0">
-    <div class="wrap pform-wrap">
-      <div class="side">
-        
-        <h2>Créez votre espace en deux minutes.</h2>
-        <p class="intro">Remplissez le formulaire de la plateforme. Vous recevez un lien pour créer le compte administrateur de votre organisation, puis un guide vous accompagne jusqu'à la première réponse.</p>
-        <ol class="selfsteps"><li><b>Formulaire</b><span>Organisation, contact, votre enquête en quelques mots.</span></li><li><b>Validation</b><span>Nous ouvrons votre espace, en général sous 24 h.</span></li><li><b>Lien personnel</b><span>Vous choisissez votre mot de passe.</span></li><li><b>Guide</b><span>Import du questionnaire, mot-clé, essai, QR code.</span></li></ol>
-        <div class="selfcta"><a class="btn" href="https://app.sahelvoice.app/rejoindre">Créer votre espace</a><a class="btn ghost" href="https://app.sahelvoice.app/login">Se connecter</a></div>
-        <ul><li>Pour les ONG, agences, entreprises, institutions et associations au Tchad</li><li>Un seul numéro WhatsApp SahelVoice : votre mot-clé ouvre votre enquête</li><li>Réponses en français aujourd'hui ; ngambay et arabe tchadien en préparation</li></ul>
-      </div>
-      <div class="pform-alt">
-      <p class="alt-h"><b>Vous préférez en parler d'abord ?</b> Ce formulaire prépare un message que vous nous envoyez par WhatsApp ou par email.</p>
-      <form class="pform" id="pform" data-l="{&quot;title&quot;: &quot;Demande de test pilote SahelVoice&quot;, &quot;subject&quot;: &quot;Demande de test pilote&quot;, &quot;missing&quot;: &quot;Merci de remplir les champs en rouge (et au moins un moyen de vous joindre).&quot;, &quot;fields&quot;: [[&quot;org&quot;, &quot;Organisation&quot;], [&quot;type&quot;, &quot;Type&quot;], [&quot;name&quot;, &quot;Contact&quot;], [&quot;phone&quot;, &quot;WhatsApp / tél.&quot;], [&quot;email&quot;, &quot;Email&quot;], [&quot;topic&quot;, &quot;Sujet&quot;], [&quot;audience&quot;, &quot;Participants&quot;], [&quot;size&quot;, &quot;Nombre&quot;], [&quot;langs&quot;, &quot;Langues&quot;], [&quot;when&quot;, &quot;Début souhaité&quot;], [&quot;questionnaire&quot;, &quot;Questionnaire&quot;], [&quot;msg&quot;, &quot;Message&quot;]]}" onsubmit="return false" novalidate>
-        <div class="grid2">
-          <div class="f"><label for="org">Organisation</label><input id="org" name="org" required autocomplete="organization"></div>
-          <div class="f"><label for="type">Type d'organisation</label><select id="type" name="type" required><option value="">Choisir…</option><option>ONG ou agence internationale</option><option>Entreprise ou commerce</option><option>Institution publique</option><option>Association</option><option>Université ou recherche</option><option>Autre</option></select></div>
-          <div class="f"><label for="name">Votre nom et fonction</label><input id="name" name="name" required autocomplete="name"></div>
-          <div class="f"><label for="phone">WhatsApp ou téléphone <span class="opt">(l'un des deux)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+235 …"></div>
-          <div class="f"><label for="email">Email <span class="opt">(l'un des deux)</span></label><input id="email" name="email" type="email" autocomplete="email"></div>
-          <div class="f"><label for="size">Nombre de participants</label><select id="size" name="size" required><option value="">Choisir…</option><option>Moins de 50</option><option>50 à 200</option><option>200 à 1 000</option><option>Plus de 1 000</option><option>Je ne sais pas encore</option></select></div>
-        </div>
-        <div class="f"><label for="topic">Sujet de l'enquête</label><input id="topic" name="topic" required placeholder="ex. suivi après distribution de kits"></div>
-        <div class="f"><label for="audience">Qui doit répondre ?</label><input id="audience" name="audience" required placeholder="ex. ménages bénéficiaires à Abéché"></div>
-        <fieldset><legend>Langues des participants</legend><div class="checks"><label><input type="checkbox" name="langs" value="Français" checked> Français</label><label><input type="checkbox" name="langs" value="Arabe tchadien"> Arabe tchadien</label><label><input type="checkbox" name="langs" value="Ngambay"> Ngambay</label><label><input type="checkbox" name="langs" value="Autre"> Autre</label></div><p class="help" style="margin-top:6px">Le français est disponible aujourd'hui. Dites-nous si vos participants parlent d'autres langues.</p></fieldset>
-        <div class="grid2">
-          <div class="f"><label for="when">Quand souhaitez-vous commencer ?</label><select id="when" name="when" required><option value="">Choisir…</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Plus tard, à définir</option></select></div>
-          <div class="f"><label for="form">Avez-vous déjà un questionnaire ?</label><select id="form" name="questionnaire" required><option value="">Choisir…</option><option>Oui, en XLSForm (KoBo ou ODK)</option><option>Oui, en Word ou sur papier</option><option>Pas encore</option></select></div>
-        </div>
-        <div class="f"><label for="msg">Autre chose à nous dire <span class="opt">(facultatif)</span></label><textarea id="msg" name="msg" placeholder="Contexte, zone, contraintes…"></textarea></div>
-        <label class="consent"><input type="checkbox" name="consent" required> <span>J'accepte que SahelVoice utilise ces informations pour me recontacter au sujet de ce pilote.</span></label>
-        <div class="send"><button type="button" class="btn wa">Envoyer par WhatsApp</button><button type="button" class="btn mail">Envoyer par email</button></div>
-        <p class="err" role="alert"></p>
-        <p class="help">Rien n'est enregistré sur ce site : le message part depuis votre WhatsApp ou votre messagerie, et vous pouvez le relire avant de l'envoyer.</p>
-      </form>
-      </div>
-    </div>
-  </section>
+  
 
   <section style="padding-top:0">
     <div class="wrap faq-wrap">
@@ -116,34 +83,12 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div>
-        <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a>
-        <p>Des enquêtes sur WhatsApp, en audio ou par écrit, pour les organisations au Tchad.</p>
-      </div>
-      <div><h3>Produit</h3><ul>
-        <li><a href="/#fonctionnement">Fonctionnement</a></li>
-        <li><a href="/demo/">Démo</a></li>
-        <li><a href="/#modeles">Modèles</a></li>
-        <li><a href="/#offres">Offres</a></li>
-        <li><a href="/traduction/">Traducteur ngambay</a></li>
-        <li><a href="https://app.sahelvoice.app/login">Se connecter</a></li>
-      </ul></div>
-      <div><h3>Entreprise</h3><ul>
-        <li><a href="/#apropos">À propos</a></li>
-        <li><a href="/#nouveautes">Nouveautés</a></li>
-        <li><a href="/#soutenir">Nous soutenir</a></li>
-        <li><a href="/#faq">Questions fréquentes</a></li>
-      </ul></div>
-      <div><h3>Contact</h3><ul>
-        <li><a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></li>
-        <li><a href="https://wa.me/23566049094">+235 66 04 90 94</a></li>
-        <li>N'Djaména, Tchad</li>
-      </ul></div>
+      <div><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a><p>Des enquêtes sur WhatsApp, par écrit ou à voix haute, pour les organisations au Tchad.</p></div>
+      <div><h3>Produit</h3><ul><li><a href="/#fonctionnement">Comment ça marche</a></li><li><a href="/demo/">Démo</a></li><li><a href="/pilote/">Le pilote gratuit</a></li><li><a href="/api/">Données et API</a></li><li><a href="/traduction/">Traducteur ngambay</a></li><li><a href="https://app.sahelvoice.app/login">Se connecter</a></li></ul></div>
+      <div><h3>Entreprise</h3><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/a-propos/#soutenir">Nous soutenir</a></li><li><a href="/#faq">Questions fréquentes</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></li><li><a href="https://wa.me/23566049094">+235 66 04 90 94</a></li><li>N'Djaména, Tchad</li></ul></div>
     </div>
-    <div class="legal">
-      <span>© 2026 SahelVoice, un service de Quantum Qube Technologies, N'Djaména, Tchad. RCCM TD-NDJ-01-2024-A10-01446.</span>
-      <span><a href="/confidentialite/">Confidentialité</a> &nbsp; <a href="/conditions/">Conditions partenaires</a></span>
-    </div>
+    <div class="legal"><span>© 2026 SahelVoice, un service de Quantum Qube Technologies, N'Djaména, Tchad. RCCM TD-NDJ-01-2024-A10-01446.</span><span><a href="/confidentialite/">Confidentialité</a> &nbsp; <a href="/conditions/">Conditions partenaires</a></span></div>
   </div>
   <div class="giant" aria-hidden="true">
     <svg viewBox="0 0 1200 236" preserveAspectRatio="xMidYMin meet">
@@ -152,8 +97,8 @@
     </svg>
   </div>
 </footer>
-<script src="/assets/pilot.js?v=202611111054"></script>
-<script src="/assets/sv.js?v=202612091000"></script>
-<script src="/assets/menu.js?v=202612091000"></script>
+<script src="/assets/pilot.js?v=202612294"></script>
+<script src="/assets/sv.js?v=202612294"></script>
+<script src="/assets/menu.js?v=202612294"></script>
 </body>
 </html>

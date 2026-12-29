@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SahelVoice | Enquêtes vocales sur WhatsApp au Tchad</title>
-<meta name="description" content="SahelVoice mène vos enquêtes sur WhatsApp. Les gens répondent par bouton, par écrit ou à voix haute ; l'IA transcrit et structure chaque réponse, votre équipe vérifie.">
+<meta name="description" content="Vos questions arrivent sur WhatsApp. Les gens répondent par bouton, par écrit ou à voix haute. Pilote gratuit pour 4 organisations au Tchad.">
 <meta property="og:title" content="SahelVoice | Enquêtes vocales sur WhatsApp au Tchad">
-<meta property="og:description" content="SahelVoice mène vos enquêtes sur WhatsApp. Les gens répondent par bouton, par écrit ou à voix haute ; l'IA transcrit et structure chaque réponse, votre équipe vérifie.">
+<meta property="og:description" content="Vos questions arrivent sur WhatsApp. Les gens répondent par bouton, par écrit ou à voix haute. Pilote gratuit pour 4 organisations au Tchad.">
 <meta property="og:image" content="https://sahelvoice.app/og.png">
 <meta property="og:url" content="https://sahelvoice.app/">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://sahelvoice.app/">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -17,119 +18,58 @@
 <link rel="alternate" hreflang="en" href="https://sahelvoice.app/en/">
 <link rel="alternate" hreflang="x-default" href="https://sahelvoice.app/">
 <link rel="stylesheet" href="/assets/fonts.css?v=202611161200">
-<link rel="stylesheet" href="/assets/sv.css?v=202612091000">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/sv.css?v=202612294">
+<link rel="stylesheet" href="/assets/home.css?v=202612294">
 </head>
 <body>
-<div class="note-bar"><div class="wrap">
-  <span><span class="dot" aria-hidden="true"></span>SahelVoice est sur WhatsApp. Pilote gratuit ouvert à&nbsp;4&nbsp;organisations.</span>
-  <span>SahelVoice fait partie du programme <b>AWS Activate</b>.</span>
-</div></div>
+<a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
   <div class="wrap">
     <nav aria-label="Navigation principale">
       <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a>
       <div class="links">
-        <a href="#fonctionnement">Fonctionnement</a>
-        <a href="#modeles">Modèles</a>
-        <a href="#offres">Offres</a>
-        <a href="#apropos">À propos</a>
-        <a href="#faq">FAQ</a>
+        <a href="/#fonctionnement">Comment ça marche</a>
+        <a href="/demo/">Démo</a>
+        <a href="/pilote/">Le pilote</a>
+        <a href="/a-propos/">À propos</a>
         <span class="lsw" role="group" aria-label="Langue"><span aria-current="true">FR</span><a href="/en/" hreflang="en" lang="en">EN</a></span>
         <a href="https://app.sahelvoice.app/login">Connexion</a>
-        <a class="btn" href="/pilote/">Demander un pilote</a>
+        <a class="btn" href="/pilote/#demande">Demander un pilote</a>
       </div>
     </nav>
   </div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <h1><span class="sr">Chaque message vocal compte. Il devient une donnée fiable.</span><span aria-hidden="true"><span class="h1a">Chaque message vocal compte.</span> <span class="rot"><span class="rot-i on">Il devient une donnée fiable.</span><span class="rot-i">Il est transcrit aussitôt.</span><span class="rot-i">Votre équipe le vérifie.</span><span class="rot-i">Il arrive dans Excel et Power BI.</span></span></span></h1>
-        <p class="lede">SahelVoice mène vos enquêtes sur WhatsApp. Les gens répondent en touchant un bouton, en écrivant ou à voix haute. L'IA transcrit et structure chaque réponse ; votre équipe vérifie.</p>
-        <div class="btns">
-          <a class="btn" href="/pilote/">Demander un pilote</a>
-          <a class="btn quiet" href="/demo/">Essayer la démo</a>
-        </div>
-        <p class="fine">Premier pilote gratuit pour les organisations au Tchad. Rien à installer pour les participants.</p>
+<main id="main">
+<section class="bhero"><div class="wrap">
+  <h1>Vos questions sur WhatsApp.<span>Leurs réponses à voix haute.</span></h1>
+  <p class="lede">SahelVoice mène vos enquêtes au Tchad, même auprès des personnes qui n'écrivent pas. Écrivez une question sur la feuille : vous verrez ce que vos participants reçoivent.</p>
+  <div class="btns"><a class="btn mint" href="/pilote/#demande">Demander un pilote gratuit</a><a class="btn line" href="/demo/">Essayer la démo complète</a></div>
+  <div class="bench">
+    <form class="sheet" onsubmit="return false">
+      <h2>Votre questionnaire</h2>
+      <label class="q" for="cq">Question 1</label>
+      <textarea id="cq" maxlength="140" rows="2">Avez-vous reçu l'assistance prévue pour votre ménage ?</textarea>
+      <fieldset><legend>Réponse attendue</legend><div class="boxes"><label><input type="radio" name="ct" id="ct-yes_no" value="yes_no" checked>Oui ou non</label><label><input type="radio" name="ct" id="ct-rating" value="rating">Note de 1 à 5</label><label><input type="radio" name="ct" id="ct-choice" value="choice">Choix</label><label><input type="radio" name="ct" id="ct-text" value="text">Libre, écrite ou vocale</label></div></fieldset>
+      <div class="optline" id="optline" hidden><label class="q" for="copt" style="margin-top:8px">Choix proposés, séparés par des virgules</label><input type="text" id="copt" value="Vivres, Argent, Kit" maxlength="120"></div>
+      <div class="tpls"><p>Ou partez d'un modèle prêt</p><div role="group" aria-label="Modèles"><button type="button" aria-pressed="true">Distribution</button><button type="button" aria-pressed="false">Santé</button><button type="button" aria-pressed="false">Formation</button><button type="button" aria-pressed="false">Eau</button><button type="button" aria-pressed="false">Plaintes</button></div><p class="meta" id="cmeta">Suivi post-distribution : 9 questions, environ 4 minutes.</p></div>
+    </form>
+    <div class="handset"><div class="screen">
+      <header><img src="/assets/icon.svg" width="40" height="40" alt=""><div><b>SahelVoice</b><small>Aperçu sur WhatsApp</small></div></header>
+      <div class="thread" id="thread">
+        <div class="ask"><div class="say"><span id="cq-out">Avez-vous reçu l'assistance prévue pour votre ménage ?</span><br><button type="button" class="hear" id="hear"><svg width="11" height="13" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg>Écouter la question lue</button></div><div class="opts" id="copts"><button type="button">Oui</button><button type="button">Non</button></div></div>
+        <div class="cue" id="cue">Touchez une réponse</div>
       </div>
-      <div class="lc-wrap"><span class="ring" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span>
-      <figure class="listen-card" aria-label="Exemple : une question lue à voix haute, une réponse vocale, la donnée obtenue" style="margin:0">
-        <div class="lc-chat">
-          <div class="lc-head"><span class="av" aria-hidden="true"></span><span><b>SahelVoice</b> &nbsp;Suivi post-distribution</span></div>
-          <div class="bub" lang="fr">Avez-vous reçu l'assistance prévue pour votre ménage ?
-            <div class="vn q" data-src="https://app.sahelvoice.app/echantillons/suivi_distribution.mp3" style="margin-top:10px">
-              <button type="button" class="vn-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="13" height="15" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="13" height="15" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-              <span class="vn-wave" aria-hidden="true"></span><span class="vn-t">0:00</span>
-            </div>
-            <div class="vn-cap">La vraie voix de SahelVoice. Appuyez sur lecture.</div>
-          </div>
-          <div class="bub out">
-            <div class="vn r">
-              <button type="button" class="vn-play" aria-label="Rejouer la réponse"><span class="i-play"><svg width="13" height="15" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span></button>
-              <span class="vn-wave" aria-hidden="true"></span><span class="vn-t">0:00</span>
-            </div>
-          </div>
-        </div>
-        <div class="lc-steps">
-          <div class="lc-row"><span class="lc-k">Transcrit</span><span class="lc-v" lang="fr">« <span class="w">oui,</span> <span class="w">on</span> <span class="w">a</span> <span class="w">tout</span> <span class="w">reçu,</span> <span class="w">merci</span> »</span></div>
-          <div class="lc-row"><span class="lc-k">Compris</span><span class="lc-v lc-data lc-pend">recu = <b>oui</b></span></div>
-          <div class="lc-row"><span class="lc-k">Vérifié</span><span class="lc-v lc-pend"><span data-status data-wait="en attente" data-done="✓ par votre équipe">en attente</span></span></div>
-        </div>
-      </figure>
-      </div>
-    </div>
-    <div class="facts">
-      <div><b>3</b><span>façons de répondre : un bouton, un texte, un message vocal</span></div>
-      <div><b>5</b><span>questionnaires prêts, à importer en un clic</span></div>
-      <div><b>0</b><span>application à installer : tout se passe dans WhatsApp</span></div>
-      <div><b>0</b><span>numéro de téléphone dans vos exports et votre API</span></div>
-    </div>
-    <p class="tools"><strong>Fonctionne avec</strong><span>WhatsApp Business</span><span>XLSForm (KoBoToolbox, ODK)</span><span>Excel et CSV</span><span>Power BI</span></p>
+    </div></div>
   </div>
-</section>
-
-<section class="mist" id="fonctionnement">
-  <div class="wrap">
-    <div class="head">
-      <h2>Trois étapes, sans formation.</h2>
-      <p>Votre équipe garde ses outils. Les participants gardent WhatsApp.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="n">1</span><h3>Importez votre questionnaire</h3>
-        <p>Le fichier XLSForm de KoBoToolbox ou ODK, tel quel, ou un de nos modèles.</p>
-        <ul class="ticks"><li><span>Questions, choix et conditions repris</span></li><li><span>Questions lues à voix haute, sans rien enregistrer</span></li></ul></div>
-      <div class="step"><span class="n">2</span><h3>Invitez les participants</h3>
-        <p>Une liste de contacts, ou un mot-clé et un QR code sur une affiche.</p>
-        <ul class="ticks"><li><span>Consentement demandé avant la première question</span></li><li><span>Audio, texte ou les deux, au choix de chacun</span></li></ul></div>
-      <div class="step"><span class="n">3</span><h3>Suivez et vérifiez</h3>
-        <p>Les réponses arrivent en direct dans votre tableau de bord.</p>
-        <ul class="ticks"><li><span>Vocaux transcrits, file de vérification pour l'équipe</span></li><li><span>Export Excel, CSV et audios prêt à analyser</span></li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="plateforme">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="head" style="margin-bottom:32px">
-          <h2>L'IA écoute. Votre équipe décide.</h2>
-          <p>Au Tchad, beaucoup de gens préfèrent parler qu'écrire. SahelVoice transcrit leurs messages vocaux et garde un humain pour ce que la machine n'est pas sûre d'avoir compris.</p>
-        </div>
-        <div class="rows">
-          <div><h3>Écoute</h3><p>Un modèle de reconnaissance vocale transcrit chaque vocal en quelques secondes, sur nos serveurs.</p>
-            <p class="ex">« nous sommes sept à la maison »</p></div>
-          <div><h3>Comprend</h3><p>Il extrait la réponse attendue : un nombre dit en toutes lettres, un oui ou un non, un choix, une note.</p>
-            <p class="ex">taille_menage = <b>7</b></p></div>
-          <div><h3>Vérifie</h3><p>Un nombre dicté est relu à la personne. Ce qui reste incertain va dans la file de vérification de votre équipe.</p>
-            <p class="ex">« Vous avez dit : 7. C'est bien ça ? » → Oui</p></div>
-        </div>
-      </div>
-      <div>
-        <div class="shot dash-shot"><div class="dash" role="img" aria-label="Tableau de bord SahelVoice : les réponses arrivent et sont vérifiées">
+  <div class="got" aria-live="polite"><dl><div><dt>Participant</dt><dd>a41c</dd></div><div><dt>Réponse</dt><dd id="g-a" class="wait">en attente</dd></div><div><dt>Reçue par</dt><dd id="g-b" class="wait">–</dd></div><div><dt>Statut</dt><dd id="g-s" class="wait">–</dd></div></dl><a class="btn mint small" href="/pilote/#demande">Demander cette enquête</a></div>
+  <p class="sim">Simulation dans votre navigateur : rien n'est envoyé. Le participant et la réponse vocale sont des exemples.</p>
+  <script type="application/json" id="bench-data">{"l": {"waiting": "en attente", "dash": "–", "cue": "Touchez une réponse", "again": "Recommencer", "yn": ["Oui", "Non"], "speak": "Répondre par un vocal (exemple)", "sample": "Il manquait le savon dans le kit", "voiceSr": "Message vocal", "byVoice": "message vocal", "byButton": "bouton", "check": "à vérifier par votre équipe", "saved": "enregistrée", "empty": "Écrivez votre question sur la feuille", "own": "Votre propre question."}, "models": [{"q": "Avez-vous reçu l'assistance prévue pour votre ménage ?", "t": "yes_no", "o": "", "audio": "https://app.sahelvoice.app/echantillons/suivi_distribution.mp3", "meta": "Suivi post-distribution : 9 questions, environ 4 minutes."}, {"q": "Au cours du dernier mois, quelqu'un de votre ménage a-t-il été malade ?", "t": "yes_no", "o": "", "audio": "https://app.sahelvoice.app/echantillons/sante_communautaire.mp3", "meta": "Santé communautaire : 7 questions, environ 3 minutes."}, {"q": "Sur une échelle de 1 à 5, quelle note donnez-vous à la formation ?", "t": "rating", "o": "", "audio": "https://app.sahelvoice.app/echantillons/satisfaction_formation.mp3", "meta": "Satisfaction après une formation : 6 questions, environ 2 minutes."}, {"q": "D'où vient l'eau que votre ménage boit ?", "t": "choice", "o": "Forage ou pompe, Borne fontaine, Puits, Rivière ou mare", "audio": "https://app.sahelvoice.app/echantillons/acces_eau.mp3", "meta": "Accès à l'eau : 7 questions, environ 3 minutes."}, {"q": "Votre message concerne :", "t": "choice", "o": "Une plainte, Une suggestion, Une question, Un remerciement", "audio": "https://app.sahelvoice.app/echantillons/retour_communaute.mp3", "meta": "Retours et plaintes : 5 questions, environ 2 minutes."}]}</script>
+</div></section>
+<div class="creds"><div class="wrap"><ul><li>Entreprise vérifiée par Meta</li><li>API officielle de WhatsApp</li><li>Compatible KoBoToolbox et ODK</li><li>SahelVoice fait partie du programme AWS Activate</li></ul></div></div>
+<section class="s" id="fonctionnement"><div class="wrap"><div class="hd"><h2>Nous préparons, ils répondent, vous vérifiez.</h2><p>Votre équipe garde son questionnaire. Les participants gardent WhatsApp.</p></div>
+<ol class="flow"><li><div class="pic" aria-hidden="true"><div class="docs"><div>Papier</div><div>Word</div><div>KoBo</div></div></div><h3>Donnez-nous votre questionnaire</h3><p>Papier, Word, KoBo ou ODK. Nous l'adaptons à WhatsApp et vous le testez sur votre téléphone.</p></li><li><div class="pic" aria-hidden="true"><div class="affiche">Donnez votre avis<svg aria-hidden="true" viewBox="0 0 116 116" class="segno"><path transform="scale(4)" class="qrline" stroke="#18215a" d="M0 0.5h7m1 0h1m2 0h4m2 0h1m1 0h1m2 0h7m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h3m3 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m3 0h1m1 0h5m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h1m1 0h3m2 0h1m1 0h1m-19 1h2m1 0h1m1 0h2m1 0h2m2 0h1m1 0h3m2 0h1m1 0h1m1 0h5m-29 1h1m1 0h4m1 0h1m1 0h1m1 0h2m2 0h3m2 0h4m4 0h1m-29 1h1m1 0h1m2 0h2m2 0h2m2 0h4m3 0h1m3 0h5m-28 1h1m5 0h3m1 0h2m1 0h1m1 0h8m1 0h1m1 0h1m-28 1h1m1 0h1m1 0h3m7 0h1m1 0h2m1 0h2m1 0h2m-23 1h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h2m2 0h4m3 0h2m-29 1h2m2 0h1m1 0h3m1 0h2m1 0h1m1 0h1m5 0h1m1 0h1m2 0h3m-29 1h1m1 0h3m2 0h1m3 0h2m3 0h3m3 0h2m4 0h1m-29 1h2m2 0h4m3 0h2m1 0h5m1 0h4m1 0h1m2 0h1m-28 1h3m1 0h1m1 0h1m3 0h6m3 0h1m1 0h1m3 0h3m-29 1h1m3 0h1m1 0h3m3 0h5m4 0h1m2 0h1m2 0h2m-28 1h2m1 0h2m1 0h4m2 0h1m2 0h2m1 0h1m2 0h2m3 0h2m-29 1h1m1 0h2m2 0h1m5 0h6m1 0h6m2 0h1m-20 1h1m1 0h5m1 0h1m1 0h1m1 0h1m3 0h1m2 0h2m-29 1h7m1 0h1m2 0h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h3m-29 1h1m5 0h1m2 0h2m3 0h1m1 0h3m1 0h1m3 0h1m-25 1h1m1 0h3m1 0h1m1 0h9m1 0h1m1 0h6m-26 1h1m1 0h3m1 0h1m2 0h2m4 0h1m1 0h1m2 0h2m2 0h2m-26 1h1m1 0h3m1 0h1m1 0h1m4 0h2m1 0h2m1 0h1m3 0h4m1 0h1m-29 1h1m5 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m3 0h1m-28 1h7m2 0h2m1 0h3m1 0h2m1 0h2m1 0h1m1 0h2m1 0h2"/></svg><small>Scannez, puis répondez par écrit ou par vocal</small></div></div><h3>Les participants répondent</h3><p>Ils reçoivent une invitation, ou scannent le QR code d'une affiche. Vous n'avez donc pas besoin d'une liste de numéros.</p></li><li><div class="pic" aria-hidden="true"><table class="tbl"><tr><th>Participant</th><th>Réponse</th></tr><tr><td>a41c</td><td>Oui</td></tr><tr><td>7c1e</td><td>Il manquait le savon</td></tr><tr><td>b09a</td><td>Non</td></tr></table></div><h3>Vous récupérez les données</h3><p>Les vocaux en français sont transcrits. Votre équipe les réécoute, corrige, puis exporte vers Excel ou Power BI.</p></li></ol></div></section>
+<section class="s mist"><div class="wrap"><div class="hd"><h2>Votre équipe voit les réponses arriver.</h2><p>Un graphique par question, l'audio à réécouter, et une file pour tout ce que la machine n'est pas sûre d'avoir compris.</p></div>
+<div class="shot dash-shot"><div class="dash" role="img" aria-label="Tableau de bord SahelVoice : les réponses arrivent et sont vérifiées">
 <div class="d-in">
   <aside class="d-side">
     <div class="d-logo"><svg width="22" height="22" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg><b>SahelVoice</b></div>
@@ -163,327 +103,28 @@
     <div class="d-toast" aria-hidden="true"><span class="d-wave"><i></i><i></i><i></i><i></i><i></i></span><div><b class="d-t1">Nouvelle réponse</b><small class="d-t2">Participant 7c1e · par la voix</small></div></div>
   </div>
 </div>
-</div></div>
-        <p class="shot-cap">Une copie animée du tableau de bord, avec des données de démonstration : les réponses arrivent, votre équipe les vérifie.</p>
-      </div>
-    </div>
-    <div class="feats">
-      <div><h3>Résultats en direct</h3><p>Un graphique par question, mis à jour à chaque réponse, avec l'audio à écouter.</p></div>
-      <div><h3>Plusieurs vocaux, une réponse</h3><p>Une personne peut répondre en deux ou trois vocaux : ils restent ensemble.</p></div>
-      <div><h3>Équipe et rôles</h3><p>Administrateurs et enquêteurs ont chacun leur accès. Chaque organisation ne voit que ses enquêtes.</p></div>
-    </div>
-    <p class="aside">Nous ne publions pas de taux de précision avant de l'avoir mesuré sur de vraies réponses tchadiennes. Le tableau de bord le calcule à partir des vérifications de vos enquêteurs.</p>
-  </div>
-</section>
-
-<section class="mist" id="modeles">
-  <div class="wrap">
-    <div class="head">
-      <h2>Un questionnaire prêt pour votre secteur.</h2>
-      <p>Cinq questionnaires écrits pour WhatsApp, à importer en un clic puis à adapter dans Excel. Écoutez comment la première question est lue.</p>
-    </div>
-    <div class="mdl">
-        <div class="mdl-tabs" role="tablist" aria-label="Secteurs"><button type="button" role="tab" id="mt-suivi_distribution" aria-controls="mp-suivi_distribution" aria-selected="true"><span>Aide alimentaire et cash</span><b>Suivi post-distribution</b></button><button type="button" role="tab" id="mt-sante_communautaire" aria-controls="mp-sante_communautaire" aria-selected="false" tabindex="-1"><span>Santé</span><b>Santé communautaire</b></button><button type="button" role="tab" id="mt-satisfaction_formation" aria-controls="mp-satisfaction_formation" aria-selected="false" tabindex="-1"><span>Formation</span><b>Satisfaction après une formation</b></button><button type="button" role="tab" id="mt-acces_eau" aria-controls="mp-acces_eau" aria-selected="false" tabindex="-1"><span>Eau et assainissement</span><b>Accès à l'eau</b></button><button type="button" role="tab" id="mt-retour_communaute" aria-controls="mp-retour_communaute" aria-selected="false" tabindex="-1"><span>Redevabilité</span><b>Retours et plaintes</b></button></div>
-        <div class="mdl-stage"><div class="mdl-pane" role="tabpanel" id="mp-suivi_distribution" aria-labelledby="mt-suivi_distribution">
-          <div class="mdl-chat">
-            <div class="mdl-head"><span class="av" aria-hidden="true"></span><div><b>SahelVoice</b><small>Enquête · Suivi post-distribution</small></div></div>
-            <div class="mdl-msgs">
-              <div class="mdl-b" lang="fr">Avez-vous reçu l'assistance prévue pour votre ménage ?<div class="mdl-btns"><span>Oui</span><span>Non</span></div></div>
-              <div class="mdl-b mdl-voice" data-src="https://app.sahelvoice.app/echantillons/suivi_distribution.mp3">
-                <button type="button" class="mdl-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-                <span class="mdl-wave" aria-hidden="true"></span><span class="mdl-t">0:00</span>
-              </div>
-            </div>
-          </div>
-          <div class="mdl-info">
-            <p class="mdl-meta">9 questions, environ 4 minutes</p>
-            <ul class="mdl-uses"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>PDM après une distribution de vivres, de kits ou de cash</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Redevabilité envers les bailleurs</span></li></ul>
-            <p class="mdl-note">Appuyez sur lecture : c'est la voix de synthèse de SahelVoice, sur notre serveur. Votre équipe peut la remplacer par sa propre voix.</p>
-          </div>
-        </div><div class="mdl-pane" role="tabpanel" id="mp-sante_communautaire" aria-labelledby="mt-sante_communautaire" hidden>
-          <div class="mdl-chat">
-            <div class="mdl-head"><span class="av" aria-hidden="true"></span><div><b>SahelVoice</b><small>Enquête · Santé communautaire</small></div></div>
-            <div class="mdl-msgs">
-              <div class="mdl-b" lang="fr">Au cours du dernier mois, quelqu'un de votre ménage a-t-il été malade ?<div class="mdl-btns"><span>Oui</span><span>Non</span></div></div>
-              <div class="mdl-b mdl-voice" data-src="https://app.sahelvoice.app/echantillons/sante_communautaire.mp3">
-                <button type="button" class="mdl-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-                <span class="mdl-wave" aria-hidden="true"></span><span class="mdl-t">0:00</span>
-              </div>
-            </div>
-          </div>
-          <div class="mdl-info">
-            <p class="mdl-meta">7 questions, environ 3 minutes</p>
-            <ul class="mdl-uses"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Enquête de base avant un projet de santé</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Suivi d'une campagne de vaccination</span></li></ul>
-            <p class="mdl-note">Appuyez sur lecture : c'est la voix de synthèse de SahelVoice, sur notre serveur. Votre équipe peut la remplacer par sa propre voix.</p>
-          </div>
-        </div><div class="mdl-pane" role="tabpanel" id="mp-satisfaction_formation" aria-labelledby="mt-satisfaction_formation" hidden>
-          <div class="mdl-chat">
-            <div class="mdl-head"><span class="av" aria-hidden="true"></span><div><b>SahelVoice</b><small>Enquête · Satisfaction après une formation</small></div></div>
-            <div class="mdl-msgs">
-              <div class="mdl-b" lang="fr">Sur une échelle de 1 à 5, quelle note donnez-vous à la formation ?<div class="mdl-btns"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div>
-              <div class="mdl-b mdl-voice" data-src="https://app.sahelvoice.app/echantillons/satisfaction_formation.mp3">
-                <button type="button" class="mdl-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-                <span class="mdl-wave" aria-hidden="true"></span><span class="mdl-t">0:00</span>
-              </div>
-            </div>
-          </div>
-          <div class="mdl-info">
-            <p class="mdl-meta">6 questions, environ 2 minutes</p>
-            <ul class="mdl-uses"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fin d'atelier ou de formation professionnelle</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Suivi trois mois après la formation</span></li></ul>
-            <p class="mdl-note">Appuyez sur lecture : c'est la voix de synthèse de SahelVoice, sur notre serveur. Votre équipe peut la remplacer par sa propre voix.</p>
-          </div>
-        </div><div class="mdl-pane" role="tabpanel" id="mp-acces_eau" aria-labelledby="mt-acces_eau" hidden>
-          <div class="mdl-chat">
-            <div class="mdl-head"><span class="av" aria-hidden="true"></span><div><b>SahelVoice</b><small>Enquête · Accès à l'eau</small></div></div>
-            <div class="mdl-msgs">
-              <div class="mdl-b" lang="fr">D'où vient l'eau que votre ménage boit ?<div class="mdl-btns"><span>Forage ou pompe</span><span>Robinet ou borne fontaine</span><span>Puits</span><span>Rivière ou mare</span></div></div>
-              <div class="mdl-b mdl-voice" data-src="https://app.sahelvoice.app/echantillons/acces_eau.mp3">
-                <button type="button" class="mdl-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-                <span class="mdl-wave" aria-hidden="true"></span><span class="mdl-t">0:00</span>
-              </div>
-            </div>
-          </div>
-          <div class="mdl-info">
-            <p class="mdl-meta">7 questions, environ 3 minutes</p>
-            <ul class="mdl-uses"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Suivi d'un forage ou d'une borne fontaine</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Évaluation rapide en saison sèche</span></li></ul>
-            <p class="mdl-note">Appuyez sur lecture : c'est la voix de synthèse de SahelVoice, sur notre serveur. Votre équipe peut la remplacer par sa propre voix.</p>
-          </div>
-        </div><div class="mdl-pane" role="tabpanel" id="mp-retour_communaute" aria-labelledby="mt-retour_communaute" hidden>
-          <div class="mdl-chat">
-            <div class="mdl-head"><span class="av" aria-hidden="true"></span><div><b>SahelVoice</b><small>Enquête · Retours et plaintes</small></div></div>
-            <div class="mdl-msgs">
-              <div class="mdl-b" lang="fr">Votre message concerne :<div class="mdl-btns"><span>Une plainte</span><span>Une suggestion</span><span>Une question</span><span>Un remerciement</span></div></div>
-              <div class="mdl-b mdl-voice" data-src="https://app.sahelvoice.app/echantillons/retour_communaute.mp3">
-                <button type="button" class="mdl-play" aria-label="Écouter la question lue par SahelVoice"><span class="i-play"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1.5v15l13-7.5z" fill="currentColor"/></svg></span><span class="i-pause"><svg width="14" height="16" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h4v16H2zM10 1h4v16h-4z" fill="currentColor"/></svg></span></button>
-                <span class="mdl-wave" aria-hidden="true"></span><span class="mdl-t">0:00</span>
-              </div>
-            </div>
-          </div>
-          <div class="mdl-info">
-            <p class="mdl-meta">5 questions, environ 2 minutes</p>
-            <ul class="mdl-uses"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Mécanisme de plaintes et de retours ouvert en continu</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Écoute des rumeurs pendant une crise</span></li></ul>
-            <p class="mdl-note">Appuyez sur lecture : c'est la voix de synthèse de SahelVoice, sur notre serveur. Votre équipe peut la remplacer par sa propre voix.</p>
-          </div>
-        </div></div>
-      </div>
-  </div>
-</section>
-
-<section id="difference">
-  <div class="wrap">
-    <div class="head">
-      <h2>Là où le formulaire s'arrête, la voix continue.</h2>
-      <p>Les formulaires sur tablette sont excellents quand un enquêteur formé est sur place. SahelVoice atteint les personnes qu'il n'atteint pas, avec le même questionnaire.</p>
-    </div>
-    <table class="cmp"><thead><tr><th scope="col"><span class="sr">Critère</span></th><th scope="col">Formulaire sur tablette</th><th scope="col">SahelVoice</th></tr></thead><tbody><tr><th scope="row">Qui répond</th><td data-l="Formulaire sur tablette">L'enquêteur saisit pour la personne</td><td data-l="SahelVoice">La personne répond elle-même, sur son téléphone</td></tr><tr><th scope="row">Ce qu'il faut</th><td data-l="Formulaire sur tablette">Une application, une tablette, une formation</td><td data-l="SahelVoice">WhatsApp, déjà installé</td></tr><tr><th scope="row">Lire et écrire</th><td data-l="Formulaire sur tablette">Nécessaire pour répondre seul</td><td data-l="SahelVoice">Pas nécessaire : les questions s'écoutent, la réponse peut être vocale</td></tr><tr><th scope="row">Zones difficiles d'accès</th><td data-l="Formulaire sur tablette">Déplacement de l'équipe à chaque passage</td><td data-l="SahelVoice">Suivi à distance, aussi souvent que nécessaire</td></tr><tr><th scope="row">Qualité des données</th><td data-l="Formulaire sur tablette">Contrôle après la saisie</td><td data-l="SahelVoice">Chaque vocal réécouté par votre équipe</td></tr><tr><th scope="row">Votre questionnaire</th><td data-l="Formulaire sur tablette">XLSForm</td><td data-l="SahelVoice">Le même XLSForm, sans le refaire</td></tr></tbody></table>
-    <div class="who">
-      <div><h3>ONG et agences</h3><p>Suivi après distribution, retours des bénéficiaires, évaluation de projets.</p></div>
-      <div><h3>Formations et associations</h3><p>Évaluation d'une formation, d'un atelier ou d'un programme de mentorat.</p></div>
-      <div><h3>Entreprises</h3><p>Satisfaction des clients, retours après livraison. Un QR code en boutique suffit.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="mist sway-sec" id="langues">
-  <div class="sway" aria-hidden="true"><i style="--d:0.00s;--h:0.35"></i><i style="--d:0.37s;--h:0.82"></i><i style="--d:0.74s;--h:0.93"></i><i style="--d:1.11s;--h:0.61"></i><i style="--d:1.48s;--h:0.62"></i><i style="--d:1.85s;--h:0.94"></i><i style="--d:2.22s;--h:0.81"></i><i style="--d:2.59s;--h:0.36"></i><i style="--d:0.06s;--h:0.83"></i><i style="--d:0.43s;--h:0.93"></i><i style="--d:0.80s;--h:0.60"></i><i style="--d:1.17s;--h:0.62"></i><i style="--d:1.54s;--h:0.94"></i><i style="--d:1.91s;--h:0.81"></i><i style="--d:2.28s;--h:0.37"></i><i style="--d:2.65s;--h:0.83"></i><i style="--d:0.12s;--h:0.93"></i><i style="--d:0.49s;--h:0.59"></i><i style="--d:0.86s;--h:0.63"></i><i style="--d:1.23s;--h:0.94"></i><i style="--d:1.60s;--h:0.80"></i><i style="--d:1.97s;--h:0.38"></i><i style="--d:2.34s;--h:0.84"></i><i style="--d:2.71s;--h:0.93"></i><i style="--d:0.18s;--h:0.58"></i><i style="--d:0.55s;--h:0.64"></i><i style="--d:0.92s;--h:0.94"></i><i style="--d:1.29s;--h:0.79"></i><i style="--d:1.66s;--h:0.39"></i><i style="--d:2.03s;--h:0.84"></i><i style="--d:2.40s;--h:0.92"></i><i style="--d:2.77s;--h:0.57"></i><i style="--d:0.24s;--h:0.65"></i><i style="--d:0.61s;--h:0.94"></i><i style="--d:0.98s;--h:0.79"></i><i style="--d:1.35s;--h:0.40"></i><i style="--d:1.72s;--h:0.85"></i><i style="--d:2.09s;--h:0.92"></i><i style="--d:2.46s;--h:0.56"></i><i style="--d:2.83s;--h:0.66"></i><i style="--d:0.30s;--h:0.95"></i><i style="--d:0.67s;--h:0.78"></i><i style="--d:1.04s;--h:0.41"></i><i style="--d:1.41s;--h:0.86"></i><i style="--d:1.78s;--h:0.92"></i><i style="--d:2.15s;--h:0.55"></i><i style="--d:2.52s;--h:0.67"></i><i style="--d:2.89s;--h:0.95"></i><i style="--d:0.36s;--h:0.77"></i><i style="--d:0.73s;--h:0.42"></i><i style="--d:1.10s;--h:0.86"></i><i style="--d:1.47s;--h:0.91"></i><i style="--d:1.84s;--h:0.54"></i><i style="--d:2.21s;--h:0.68"></i><i style="--d:2.58s;--h:0.95"></i><i style="--d:0.05s;--h:0.77"></i><i style="--d:0.42s;--h:0.43"></i><i style="--d:0.79s;--h:0.87"></i><i style="--d:1.16s;--h:0.91"></i><i style="--d:1.53s;--h:0.53"></i><i style="--d:1.90s;--h:0.69"></i><i style="--d:2.27s;--h:0.95"></i><i style="--d:2.64s;--h:0.76"></i><i style="--d:0.11s;--h:0.44"></i></div>
-  <div class="wrap">
-    <div class="head">
-      <h2>Le français aujourd'hui. Les langues du Tchad ensuite.</h2>
-      <p>Les grands modèles vocaux comprennent mal les langues du Tchad, faute de données. Nous construisons ces données avec les communautés, avec l'accord explicite de chaque personne.</p>
-    </div>
-    <div class="langs">
-      <div class="lang"><h3>Français</h3><p>Transcription, compréhension et questions lues à voix haute.</p><span class="state on">Disponible</span></div>
-      <div class="lang"><h3>Ngambay</h3><p>Traduction écrite des questionnaires avec notre propre modèle, relue par un locuteur. La voix suivra.</p><span class="state test">Traduction en test</span></div>
-      <div class="lang"><h3>Arabe tchadien</h3><p>Collecte de données vocales, avec l'accord des personnes.</p><span class="state soon">En préparation</span></div>
-    </div>
-    <div class="after"><a class="btn quiet" href="/traduction/">Essayer le traducteur français → ngambay</a></div>
-  </div>
-</section>
-
-<section id="donnees">
-  <div class="wrap">
-    <div class="head"><h2>Les répondants gardent le contrôle.</h2></div>
-    <div class="grid2">
-      <div><h3>Consentement d'abord</h3><p>Demandé avant la première question. Sans accord, rien n'est enregistré.</p></div>
-      <div><h3>STOP arrête tout</h3><p>Écrire STOP met fin aux messages, pour toutes les organisations, pour toujours.</p></div>
-      <div><h3>Numéros masqués</h3><p>Remplacés par un code dans les exports et l'API, cachés dans le tableau de bord.</p></div>
-      <div><h3>Données supprimées quand vous le décidez</h3><p>Les vocaux s'effacent après le délai choisi. Votre équipe peut tout supprimer après le téléchargement.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="mist" id="offres">
-  <div class="wrap">
-    <div class="head">
-      <h2>Commencez par un pilote gratuit.</h2>
-      <p>Puis choisissez la formule qui suit votre rythme d'enquêtes.</p>
-    </div>
-    <div class="plans">
-      <div class="plan"><h3>Pilote</h3><p class="price">Gratuit<small>votre première enquête</small></p>
-        <p>Pour découvrir SahelVoice avec une vraie enquête, préparée avec vous.</p>
-        <ul class="ticks"><li><span>Réponses en texte, boutons et voix</span></li><li><span>Tableau de bord et file de vérification</span></li><li><span>Export Excel et audios</span></li></ul>
-        <a class="btn" href="/pilote/">Demander un pilote</a></div>
-      <div class="plan main"><span class="tag">Pour enquêter souvent</span><h3>Organisation</h3><p class="price">Sur devis<small>selon le volume</small></p>
-        <p>Pour les ONG, agences et entreprises qui enquêtent régulièrement.</p>
-        <ul class="ticks"><li><span>Plusieurs enquêtes et plusieurs équipes</span></li><li><span>Modèles, invitations, mots-clés et QR codes</span></li><li><span>API pour Excel et Power BI</span></li></ul>
-        <a class="btn quiet" href="mailto:contact@sahelvoice.app?subject=Offre%20Organisation%20-%20SahelVoice">Nous écrire</a></div>
-      <div class="plan"><h3>Sur mesure</h3><p class="price">Parlons-en<small>grandes campagnes</small></p>
-        <p>Pour les grandes campagnes et les besoins spécifiques.</p>
-        <ul class="ticks"><li><span>Hébergement et données dédiés</span></li><li><span>Langues et parcours vocaux sur mesure</span></li><li><span>Accompagnement sur le terrain</span></li></ul>
-        <a class="btn quiet" href="mailto:contact@sahelvoice.app?subject=Offre%20sur%20mesure%20-%20SahelVoice">Parler à l'équipe</a></div>
-    </div>
-    <p class="plans-note">Les invitations WhatsApp sont facturées par Meta selon son propre tarif ; nous vous l'expliquons avant de commencer.</p>
-  </div>
-</section>
-
-<section id="api">
-  <div class="wrap api">
-    <div>
-      <div class="head" style="margin-bottom:28px">
-        <h2>Vos résultats dans Excel, Power BI ou vos scripts.</h2>
-        <p>Chaque organisation crée ses clés d'API depuis le tableau de bord.</p>
-      </div>
-      <ul class="ticks"><li><span><b>Lecture seule.</b> Une clé lit vos enquêtes, sans rien envoyer ni modifier.</span></li><li><span><b>Aucun numéro de téléphone.</b> Chaque personne a un code.</span></li><li><span><b>Une clé par outil.</b> Remplacée sans coupure, révoquée en un clic.</span></li></ul>
-    </div>
-    <div class="api-card">
-        <div class="api-tabs" role="tablist" aria-label="Exemples">
-          <button type="button" role="tab" aria-selected="true" aria-controls="ap-curl" id="at-curl">cURL</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="ap-py" id="at-py" tabindex="-1">Python</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="ap-xl" id="at-xl" tabindex="-1">Excel · Power BI</button>
-          <button type="button" class="api-copy" data-l-copy="Copier" data-l-done="Copié">Copier</button>
-        </div>
-        <div class="api-pane" role="tabpanel" id="ap-curl" aria-labelledby="at-curl"><pre><span class="c"># les réponses terminées, en JSON</span>
-BASE=https://app.sahelvoice.app/api/v1
-curl -H "Authorization: Bearer <span class="v">$SAHELVOICE_KEY</span>" \
-  "$BASE/surveys/suivi/responses?status=done"</pre></div>
-        <div class="api-pane" role="tabpanel" id="ap-py" aria-labelledby="at-py" hidden><pre>import os, requests
-
-BASE = "https://app.sahelvoice.app/api/v1"
-KEY = os.environ["SAHELVOICE_KEY"]
-
-r = requests.get(f"{BASE}/surveys/suivi/responses",
-                 headers={"Authorization": f"Bearer {KEY}"},
-                 params={"status": "done"}, timeout=30)
-for resp in r.json()["responses"]:
-    print(resp["respondent"], resp["answers"]["recu"]["value"])</pre></div>
-        <div class="api-pane" role="tabpanel" id="ap-xl" aria-labelledby="at-xl" hidden><ol class="api-xl"><li>Excel : <b>Données</b>, puis <b>À partir du web</b>. Power BI : <b>Obtenir les données</b>, puis <b>Web</b>.</li><li>Collez l'adresse du CSV de votre enquête.</li><li>Ajoutez l'en-tête <code>Authorization</code> avec votre clé.</li><li><b>Actualiser</b> recharge les dernières réponses.</li></ol></div>
-        <div class="api-out"><span class="api-lbl">Réponse · 200</span><pre>{
-  "respondent": "a41c09e2f7b3",
-  "status": "done",
-  "answers": {
-    "recu":    { "value": "oui", "source": "button" },
-    "menage":  { "value": "6", "source": "voice" },
-    "plainte": { "text": "<span class="g">il manquait le savon</span>" }
-  }
-}</pre></div>
-      </div>
-  </div>
-</section>
-
-<section class="mist" id="nouveautes">
-  <div class="wrap">
-    <div class="head"><h2>Ce que nous avons livré ce mois-ci.</h2></div>
-    <div class="ups">
-      <div class="up"><time datetime="2026-11-27">27 novembre 2026</time><div><h3>Plusieurs vocaux pour une même réponse</h3><p>Sur une question ouverte, une personne peut envoyer plusieurs messages vocaux : ils forment une seule réponse.</p></div></div>
-      <div class="up"><time datetime="2026-11-26">26 novembre 2026</time><div><h3>Modèles prêts, consommation et API</h3><p>Cinq questionnaires prêts pour WhatsApp, une page qui montre l'activité du mois, et des clés d'API pour Excel et Power BI.</p></div></div>
-      <div class="up"><time datetime="2026-11">Novembre 2026</time><div><h3>Chaque question lue à voix haute</h3><p>Une voix lit les questions en français, chiffres et montants compris. Chaque personne choisit l'audio, le texte, ou les deux.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="apropos">
-  <div class="wrap">
-    <div class="head"><h2>Qui construit SahelVoice.</h2></div>
-    <div class="about">
-      <div>
-        <img src="/fondateur-640.jpg" width="240" height="240" alt="Sakayo Toadoum Sari" loading="lazy">
-        <p class="who-name">Sakayo Toadoum Sari</p>
-        <p class="who-role">Fondateur</p>
-        <p class="socials"><a href="https://www.linkedin.com/in/toadoum">LinkedIn</a><a href="https://scholar.google.com/citations?user=uKClSfsAAAAJ">Google Scholar</a><a href="https://github.com/Toadoum">GitHub</a><a href="https://huggingface.co/Toadoum">Hugging Face</a></p>
-      </div>
-      <div class="prose">
-        <p>SahelVoice est un produit de <strong>Quantum Qube Technologies</strong>, une entreprise enregistrée à N'Djaména en 2024.</p>
-        <p>Son fondateur, Sakayo Toadoum Sari, est né au Tchad. Il parle le mbay, sa langue maternelle, et le ngambay, la langue sur laquelle il fait de la recherche depuis 2021. Il est passé par AIMS Cameroun, l'AMMI à AIMS Sénégal et l'EPFL, et prépare un doctorat en intelligence artificielle, sur le traitement automatique des langues.</p>
-        <p>Il a créé SahelVoice pour que les organisations au Tchad entendent aussi les personnes qui ne remplissent pas de formulaire en français.</p>
-        <div class="paper">
-          <p class="meta">NLP4TIA 2023, Varna · ACL Anthology</p>
-          <h3>Ngambay-French Neural Machine Translation (sba-Fr)</h3>
-          <p class="authors">Sakayo Toadoum Sari, Angela Fan, Lema Logamou Seknewna</p>
-          <p class="authors">Le premier corpus de traduction ngambay–français. Le modèle qui en est issu traduit aujourd'hui les questionnaires de SahelVoice.</p>
-          <div class="btns"><a class="btn quiet small" href="https://aclanthology.org/2023.nlp4tia-1.6/">Lire l'article</a><a class="btn quiet small" href="https://arxiv.org/abs/2308.13497">arXiv</a></div>
-        </div>
-      </div>
-    </div>
-    <div class="needs" id="soutenir">
-      <h3 class="sub">Ce qui nous aiderait maintenant.</h3>
-      <p>La plateforme marche. Pour la mettre entre les mains des organisations du Tchad, voici ce que nous cherchons.</p>
-      <div class="need-list">
-        <div class="need"><b>Organisations pilotes</b><span>ONG, agences des Nations unies et projets publics qui enquêtent au Tchad.</span></div>
-        <div class="need"><b>Financement d'amorçage</b><span>Subventions, prix et investisseurs d'impact, pour des pilotes gratuits et une petite équipe à N'Djaména.</span></div>
-        <div class="need"><b>Calcul GPU</b><span>Pour entraîner nos modèles de voix et de traduction en ngambay et en arabe tchadien.</span></div>
-        <div class="need"><b>Locuteurs et linguistes</b><span>Pour enregistrer, transcrire et vérifier, avec accord et rémunération.</span></div>
-        <div class="need"><b>Partenaires de recherche</b><span>Universités et laboratoires, pour construire ensemble données et évaluations.</span></div>
-      </div>
-      <div class="after"><a class="btn quiet" href="mailto:contact@sahelvoice.app?subject=Soutenir%20SahelVoice">Nous écrire : contact@sahelvoice.app</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="mist" id="faq">
-  <div class="wrap">
-    <div class="head"><h2>Questions fréquentes.</h2></div>
-    <div class="faq">
-      <details><summary>Les participants doivent-ils installer une application ?</summary><p>Non. Tout se passe dans WhatsApp, que la personne utilise déjà. Elle écrit un mot-clé, scanne un QR code ou répond à une invitation, et l'enquête commence.</p></details>
-      <details><summary>Faut-il savoir écrire pour répondre ?</summary><p>Non. Chacun choisit de recevoir les questions en audio, par écrit ou les deux, et répond par un bouton ou un message vocal. L'IA transcrit, votre équipe vérifie.</p></details>
-      <details><summary>Pouvons-nous utiliser notre questionnaire KoBo ou ODK ?</summary><p>Oui. Importez votre fichier XLSForm tel quel. Ce que WhatsApp ne peut pas faire, comme une photo ou un point GPS, est signalé avant l'envoi.</p></details>
-      <details><summary>Quand pouvons-nous commencer ?</summary><p>Dès maintenant. Meta a vérifié notre entreprise et notre numéro WhatsApp est en service. Nous ouvrons un pilote gratuit pour 4 organisations : faites votre demande sur la <a href="/pilote/">page pilote</a>, puis écrivez-nous à <a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a>.</p></details>
-      <details><summary>Que deviennent les données ?</summary><p>Chaque organisation ne voit que ses enquêtes. Les numéros sont masqués, les vocaux supprimés après le délai choisi, et leur réutilisation pour la recherche demande un second accord, séparé.</p></details>
-      <details><summary>Combien ça coûte ?</summary><p>Le premier pilote est gratuit. Ensuite, la formule Organisation est sur devis selon le volume. Les invitations WhatsApp sont facturées par Meta.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="cta-band">
-  <svg class="cta-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d=""/><path d=""/><path d=""/></svg>
-  <div class="wrap">
-    <h2>Lancez votre première enquête vocale.</h2>
-    <p>Vous êtes une ONG, une entreprise ou une association au Tchad ? Le premier pilote est gratuit : nous préparons l'enquête avec vous.</p>
-    <div class="btns"><a class="btn" href="/pilote/">Demander un pilote</a><a class="btn quiet" href="/demo/">Essayer la démo</a></div>
-    <div class="contact"><span>Email <a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></span><span>WhatsApp <a href="https://wa.me/23566049094">+235 66 04 90 94</a></span><span>N'Djaména, Tchad</span></div>
-  </div>
-</section>
+</div></div><p class="shot-cap">Copie animée du tableau de bord, avec des données de démonstration.</p>
+<div class="team"><div><h3>Un humain vérifie</h3><p>Un nombre dicté est relu à la personne. Le reste passe par vos enquêteurs.</p></div><div><h3>Chacun son accès</h3><p>Administrateurs et enquêteurs ont des rôles séparés. Une organisation ne voit que ses enquêtes.</p></div><div><h3>La précision est mesurée</h3><p>Nous ne publions pas de taux avant de l'avoir mesuré sur de vraies réponses. Votre tableau de bord le calcule.</p></div></div></div></section>
+<section class="s"><div class="wrap"><div class="hd"><h2>Quand choisir SahelVoice, et quand s'en passer.</h2></div><div class="fit"><div><h3>SahelVoice convient pour</h3><ul class="plain"><li><b>Le suivi après une distribution</b><span>Savoir vite ce qui a été reçu et ce qui manquait.</span></li><li><b>Les plaintes et les retours</b><span>Un canal ouvert en continu, en vocal si la personne préfère.</span></li><li><b>L'évaluation d'une formation</b><span>Le jour même, puis trois mois après.</span></li><li><b>Le suivi à distance</b><span>Reposer les mêmes questions sans refaire le déplacement.</span></li></ul></div><div class="no"><h3>Gardez un enquêteur sur place si</h3><ul class="plain"><li><b>Vos participants n'ont ni WhatsApp ni réseau</b><span>Les deux méthodes peuvent se compléter.</span></li><li><b>Il faut des photos ou des points GPS</b><span>KoBo et ODK font cela très bien.</span></li><li><b>Ils ne parlent que ngambay ou arabe tchadien</b><span>Nous y travaillons : seul le français est transcrit aujourd'hui.</span></li></ul></div></div></div></section>
+<section class="s mist" id="pilote-gratuit"><div class="wrap"><div class="hd"><h2>Un pilote gratuit, en quatre semaines.</h2><p>Nous l'ouvrons à 4 organisations au Tchad : ONG, institutions, associations ou entreprises.</p></div>
+<ol class="wk4"><li><small>Semaine 1</small><h3>Préparer</h3><p>Questionnaire, texte de consentement, essai sur vos téléphones.</p></li><li><small>Semaine 2</small><h3>Lancer</h3><p>Invitations ou affiches, prise en main avec vos enquêteurs.</p></li><li><small>Semaine 3</small><h3>Écouter</h3><p>Les réponses arrivent, votre équipe vérifie les vocaux.</p></li><li><small>Semaine 4</small><h3>Faire le bilan</h3><p>Données, taux de réponse, précision mesurée, recommandations.</p></li></ol>
+<div class="deal"><div><h3>Vous apportez</h3><p>Un questionnaire, même sur papier, une personne à joindre et un ou deux enquêteurs.</p></div><div><h3>Vous payez</h3><p>Rien à SahelVoice. Seules les invitations à une liste sont facturées par Meta, et nous vous donnons le montant avant. Avec un QR code, il n'y en a pas.</p></div><div><h3>Ensuite</h3><p>Vous arrêtez, ou vous continuez avec une formule sur devis, selon votre volume.</p></div><div class="btns"><a class="btn" href="/pilote/#demande">Demander un pilote gratuit</a></div></div></div></section>
+<section class="s"><div class="wrap"><div class="hd"><h2>La personne qui répond garde le contrôle.</h2></div><div class="ctrl"><div><h3>Son accord d'abord</h3><p>Il est demandé avant la première question. Sans accord, l'enquête ne commence pas.</p></div><div><h3>STOP arrête tout</h3><p>Les messages cessent, pour toutes les organisations. Rien ne reprend tant que la personne ne l'écrit pas elle-même.</p></div><div><h3>Son numéro est caché</h3><p>Un code le remplace dans les exports et dans l'API.</p></div><div><h3>Sa voix est effacée</h3><p>Les vocaux sont supprimés après le délai choisi. Les réutiliser pour la recherche demande un second accord.</p></div></div></div></section>
+<section class="s mist"><div class="wrap maker"><img src="/fondateur-640.jpg" width="200" height="200" alt="Sakayo Toadoum Sari" loading="lazy"><div><blockquote>« J'ai créé SahelVoice pour que les organisations au Tchad entendent aussi les personnes qui ne remplissent pas de formulaire. »</blockquote><p>Sakayo Toadoum Sari, fondateur. Né au Tchad, chercheur en traitement automatique des langues, coauteur du premier corpus de traduction ngambay–français.</p><p><a href="/a-propos/">Lire son parcours et nos travaux</a></p></div></div></section>
+<section class="s" id="faq"><div class="wrap"><div class="hd"><h2>Questions fréquentes.</h2></div><div class="faq"><details><summary>Les participants doivent-ils installer une application ?</summary><p>Non. Tout se passe dans WhatsApp. La personne écrit un mot-clé, scanne un QR code ou répond à une invitation, et l'enquête commence.</p></details><details><summary>Faut-il savoir écrire pour répondre ?</summary><p>Non. Chacun peut écouter les questions, toucher un bouton ou envoyer un message vocal. Vos enquêteurs vérifient ensuite les vocaux.</p></details><details><summary>Et si les participants n'ont pas internet ?</summary><p>SahelVoice a besoin de WhatsApp et d'un peu de réseau. Pour les autres personnes, un enquêteur sur place reste la meilleure solution.</p></details><details><summary>Pouvons-nous utiliser notre questionnaire KoBo ou ODK ?</summary><p>Oui, le fichier XLSForm s'importe tel quel. Ce que WhatsApp ne peut pas faire, comme une photo ou un point GPS, est signalé avant l'envoi.</p></details><details><summary>Que deviennent les données ?</summary><p>Elles restent les vôtres. Les numéros sont masqués, les vocaux supprimés après le délai choisi, et chaque organisation ne voit que ses enquêtes.</p></details><details><summary>Quand pouvons-nous commencer ?</summary><p>Dès maintenant. Écrivez-nous depuis la <a href="/pilote/">page du pilote</a> ou à <a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a>.</p></details></div></div></section>
+<section class="end"><div class="wrap"><h2>Quelle question voulez-vous poser ?</h2><p>Envoyez-la-nous, même sur une photo de votre formulaire papier. Nous vous montrons le résultat sur votre téléphone.</p>
+<div class="btns"><a class="btn mint" href="/pilote/#demande">Demander un pilote gratuit</a><a class="btn line" href="/demo/">Essayer la démo complète</a></div>
+<p class="way">Par email : <a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a><br>Par WhatsApp : <a href="https://wa.me/23566049094">+235 66 04 90 94</a></p></div></section>
 </main>
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div>
-        <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a>
-        <p>Des enquêtes sur WhatsApp, en audio ou par écrit, pour les organisations au Tchad.</p>
-      </div>
-      <div><h3>Produit</h3><ul>
-        <li><a href="/#fonctionnement">Fonctionnement</a></li>
-        <li><a href="/demo/">Démo</a></li>
-        <li><a href="/#modeles">Modèles</a></li>
-        <li><a href="/#offres">Offres</a></li>
-        <li><a href="/traduction/">Traducteur ngambay</a></li>
-        <li><a href="https://app.sahelvoice.app/login">Se connecter</a></li>
-      </ul></div>
-      <div><h3>Entreprise</h3><ul>
-        <li><a href="/#apropos">À propos</a></li>
-        <li><a href="/#nouveautes">Nouveautés</a></li>
-        <li><a href="/#soutenir">Nous soutenir</a></li>
-        <li><a href="/#faq">Questions fréquentes</a></li>
-      </ul></div>
-      <div><h3>Contact</h3><ul>
-        <li><a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></li>
-        <li><a href="https://wa.me/23566049094">+235 66 04 90 94</a></li>
-        <li>N'Djaména, Tchad</li>
-      </ul></div>
+      <div><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a><p>Des enquêtes sur WhatsApp, par écrit ou à voix haute, pour les organisations au Tchad.</p></div>
+      <div><h3>Produit</h3><ul><li><a href="/#fonctionnement">Comment ça marche</a></li><li><a href="/demo/">Démo</a></li><li><a href="/pilote/">Le pilote gratuit</a></li><li><a href="/api/">Données et API</a></li><li><a href="/traduction/">Traducteur ngambay</a></li><li><a href="https://app.sahelvoice.app/login">Se connecter</a></li></ul></div>
+      <div><h3>Entreprise</h3><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/a-propos/#soutenir">Nous soutenir</a></li><li><a href="/#faq">Questions fréquentes</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></li><li><a href="https://wa.me/23566049094">+235 66 04 90 94</a></li><li>N'Djaména, Tchad</li></ul></div>
     </div>
-    <div class="legal">
-      <span>© 2026 SahelVoice, un service de Quantum Qube Technologies, N'Djaména, Tchad. RCCM TD-NDJ-01-2024-A10-01446.</span>
-      <span><a href="/confidentialite/">Confidentialité</a> &nbsp; <a href="/conditions/">Conditions partenaires</a></span>
-    </div>
+    <div class="legal"><span>© 2026 SahelVoice, un service de Quantum Qube Technologies, N'Djaména, Tchad. RCCM TD-NDJ-01-2024-A10-01446.</span><span><a href="/confidentialite/">Confidentialité</a> &nbsp; <a href="/conditions/">Conditions partenaires</a></span></div>
   </div>
   <div class="giant" aria-hidden="true">
     <svg viewBox="0 0 1200 236" preserveAspectRatio="xMidYMin meet">
@@ -492,7 +133,8 @@ for resp in r.json()["responses"]:
     </svg>
   </div>
 </footer>
-<script src="/assets/sv.js?v=202612091000"></script>
-<script src="/assets/menu.js?v=202612091000"></script>
+<script src="/assets/home.js?v=202612294"></script>
+<script src="/assets/sv.js?v=202612294"></script>
+<script src="/assets/menu.js?v=202612294"></script>
 </body>
 </html>

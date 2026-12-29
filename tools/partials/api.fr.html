@@ -1,0 +1,32 @@
+<div class="api-card">
+        <div class="api-tabs" role="tablist" aria-label="Exemples">
+          <button type="button" role="tab" aria-selected="true" aria-controls="ap-curl" id="at-curl">cURL</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="ap-py" id="at-py" tabindex="-1">Python</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="ap-xl" id="at-xl" tabindex="-1">Excel · Power BI</button>
+          <button type="button" class="api-copy" data-l-copy="Copier" data-l-done="Copié">Copier</button>
+        </div>
+        <div class="api-pane" role="tabpanel" id="ap-curl" aria-labelledby="at-curl"><pre><span class="c"># les réponses terminées, en JSON</span>
+BASE=https://app.sahelvoice.app/api/v1
+curl -H "Authorization: Bearer <span class="v">$SAHELVOICE_KEY</span>" \
+  "$BASE/surveys/suivi/responses?status=done"</pre></div>
+        <div class="api-pane" role="tabpanel" id="ap-py" aria-labelledby="at-py" hidden><pre>import os, requests
+
+BASE = "https://app.sahelvoice.app/api/v1"
+KEY = os.environ["SAHELVOICE_KEY"]
+
+r = requests.get(f"{BASE}/surveys/suivi/responses",
+                 headers={"Authorization": f"Bearer {KEY}"},
+                 params={"status": "done"}, timeout=30)
+for resp in r.json()["responses"]:
+    print(resp["respondent"], resp["answers"]["recu"]["value"])</pre></div>
+        <div class="api-pane" role="tabpanel" id="ap-xl" aria-labelledby="at-xl" hidden><ol class="api-xl"><li>Excel : <b>Données</b>, puis <b>À partir du web</b>. Power BI : <b>Obtenir les données</b>, puis <b>Web</b>.</li><li>Collez l'adresse du CSV de votre enquête.</li><li>Ajoutez l'en-tête <code>Authorization</code> avec votre clé.</li><li><b>Actualiser</b> recharge les dernières réponses.</li></ol></div>
+        <div class="api-out"><span class="api-lbl">Réponse · 200</span><pre>{
+  "respondent": "a41c09e2f7b3",
+  "status": "done",
+  "answers": {
+    "recu":    { "value": "oui", "source": "button" },
+    "menage":  { "value": "6", "source": "voice" },
+    "plainte": { "text": "<span class="g">il manquait le savon</span>" }
+  }
+}</pre></div>
+      </div>

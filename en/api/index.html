@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and API | SahelVoice</title>
+<meta name="description" content="Get your results in Excel, Power BI or your scripts, with no phone numbers.">
+<meta property="og:title" content="Data and API | SahelVoice">
+<meta property="og:description" content="Get your results in Excel, Power BI or your scripts, with no phone numbers.">
+<meta property="og:image" content="https://sahelvoice.app/og.png">
+<meta property="og:url" content="https://sahelvoice.app/en/api/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sahelvoice.app/en/api/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="fr" href="https://sahelvoice.app/api/">
+<link rel="alternate" hreflang="en" href="https://sahelvoice.app/en/api/">
+<link rel="alternate" hreflang="x-default" href="https://sahelvoice.app/api/">
+<link rel="stylesheet" href="/assets/fonts.css?v=202611161200">
+<link rel="stylesheet" href="/assets/sv.css?v=202612294">
+<link rel="stylesheet" href="/assets/home.css?v=202612294">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="/en/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a>
+      <div class="links">
+        <a href="/en/#how">How it works</a>
+        <a href="/demo/">Demo</a>
+        <a href="/en/pilot/">The pilot</a>
+        <a href="/en/about/">About</a>
+        <span class="lsw" role="group" aria-label="Language"><a href="/api/" hreflang="fr" lang="fr">FR</a><span aria-current="true">EN</span></span>
+        <a href="https://app.sahelvoice.app/login">Log in</a>
+        <a class="btn" href="/en/pilot/#demande">Request a pilot</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1 style="max-width:16em">Your results in Excel, Power BI or your scripts.</h1><p>Each organisation creates its keys from its dashboard.</p></div></section>
+<section class="s" style="padding-top:16px"><div class="wrap api"><div><ul class="plain"><li><b>Read-only</b><span>A key reads your surveys. It cannot send or change anything.</span></li><li><b>No phone numbers</b><span>Each person has a code.</span></li><li><b>One key per tool</b><span>Replace it without downtime, revoke it in one click.</span></li></ul></div><div class="api-card">
+        <div class="api-tabs" role="tablist" aria-label="Examples">
+          <button type="button" role="tab" aria-selected="true" aria-controls="ap-curl" id="at-curl">cURL</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="ap-py" id="at-py" tabindex="-1">Python</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="ap-xl" id="at-xl" tabindex="-1">Excel · Power BI</button>
+          <button type="button" class="api-copy" data-l-copy="Copy" data-l-done="Copied">Copy</button>
+        </div>
+        <div class="api-pane" role="tabpanel" id="ap-curl" aria-labelledby="at-curl"><pre><span class="c"># completed responses, as JSON</span>
+BASE=https://app.sahelvoice.app/api/v1
+curl -H "Authorization: Bearer <span class="v">$SAHELVOICE_KEY</span>" \
+  "$BASE/surveys/suivi/responses?status=done"</pre></div>
+        <div class="api-pane" role="tabpanel" id="ap-py" aria-labelledby="at-py" hidden><pre>import os, requests
+
+BASE = "https://app.sahelvoice.app/api/v1"
+KEY = os.environ["SAHELVOICE_KEY"]
+
+r = requests.get(f"{BASE}/surveys/suivi/responses",
+                 headers={"Authorization": f"Bearer {KEY}"},
+                 params={"status": "done"}, timeout=30)
+for resp in r.json()["responses"]:
+    print(resp["respondent"], resp["answers"]["recu"]["value"])</pre></div>
+        <div class="api-pane" role="tabpanel" id="ap-xl" aria-labelledby="at-xl" hidden><ol class="api-xl"><li>Excel: <b>Data</b>, then <b>From Web</b>. Power BI: <b>Get data</b>, then <b>Web</b>.</li><li>Paste your survey's CSV address.</li><li>Add the <code>Authorization</code> header with your key.</li><li><b>Refresh</b> loads the latest answers.</li></ol></div>
+        <div class="api-out"><span class="api-lbl">Response · 200</span><pre>{
+  "respondent": "a41c09e2f7b3",
+  "status": "done",
+  "answers": {
+    "recu":    { "value": "oui", "source": "button" },
+    "menage":  { "value": "6", "source": "voice" },
+    "plainte": { "text": "<span class="g">the soap was missing</span>" }
+  }
+}</pre></div>
+      </div></div></section>
+<section class="end"><div class="wrap"><h2>What would you like to ask?</h2><p>Send it to us, even as a photo of your paper form. We will show you the result on your phone.</p>
+<div class="btns"><a class="btn mint" href="/en/pilot/#demande">Request a free pilot</a><a class="btn line" href="/demo/">Try the full demo</a></div>
+<p class="way">Email: <a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a><br>WhatsApp: <a href="https://wa.me/23566049094">+235 66 04 90 94</a></p></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="/en/"><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>SahelVoice</a><p>WhatsApp surveys, answered in writing or out loud, for organisations in Chad.</p></div>
+      <div><h3>Product</h3><ul><li><a href="/en/#how">How it works</a></li><li><a href="/demo/">Demo</a></li><li><a href="/en/pilot/">The free pilot</a></li><li><a href="/en/api/">Data and API</a></li><li><a href="/en/translation/">Ngambay translator</a></li><li><a href="https://app.sahelvoice.app/login">Log in</a></li></ul></div>
+      <div><h3>Company</h3><ul><li><a href="/en/about/">About</a></li><li><a href="/en/about/#support">Support us</a></li><li><a href="/en/#faq">FAQ</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="mailto:contact@sahelvoice.app">contact@sahelvoice.app</a></li><li><a href="https://wa.me/23566049094">+235 66 04 90 94</a></li><li>N'Djamena, Chad</li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 SahelVoice, a service of Quantum Qube Technologies, N'Djamena, Chad. RCCM TD-NDJ-01-2024-A10-01446.</span><span><a href="/en/privacy/">Privacy</a> &nbsp; <a href="/en/terms/">Partner terms</a></span></div>
+  </div>
+  <div class="giant" aria-hidden="true">
+    <svg viewBox="0 0 1200 236" preserveAspectRatio="xMidYMin meet">
+      <defs><clipPath id="sv-word"><text x="600" y="214" text-anchor="middle" textLength="1180" lengthAdjust="spacingAndGlyphs">SahelVoice</text></clipPath></defs>
+      <g clip-path="url(#sv-word)"><rect class="giant-bg" width="1200" height="236"/><g class="giant-bars"></g></g>
+    </svg>
+  </div>
+</footer>
+<script src="/assets/home.js?v=202612294"></script>
+<script src="/assets/sv.js?v=202612294"></script>
+<script src="/assets/menu.js?v=202612294"></script>
+</body>
+</html>
