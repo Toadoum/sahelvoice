@@ -2,7 +2,7 @@
 Run from the repository root:  python3 tools/build.py"""
 import json, re, html, pathlib, segno
 R = pathlib.Path(__file__).resolve().parent.parent
-V = "202612295"
+V = "202701022"
 part = lambda n, l: (R/f"tools/partials/{n}.{l}.html").read_text(encoding="utf-8")
 LOGO = '<svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#2e3c8c"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M11 25v-8"/><path d="M16 29V13"/><path d="M21 26V16" stroke="#3ddc97"/><path d="M26 22v-4"/><path d="M31 24v-6"/></g></svg>'
 SITE, APP = "https://sahelvoice.app", "https://app.sahelvoice.app"
@@ -34,6 +34,7 @@ T = {
           ("Eau", "D'où vient l'eau que votre ménage boit ?", "choice", "Forage ou pompe, Borne fontaine, Puits, Rivière ou mare", "acces_eau", "Accès à l'eau : 7 questions, environ 3 minutes."),
           ("Plaintes", "Votre message concerne :", "choice", "Une plainte, Une suggestion, Une question, Un remerciement", "retour_communaute", "Retours et plaintes : 5 questions, environ 2 minutes.")],
   creds=["Entreprise vérifiée par Meta", "API officielle de WhatsApp", "Compatible KoBoToolbox et ODK", "SahelVoice fait partie du programme AWS Activate"],
+  bar=["SahelVoice est sur WhatsApp. Pilote gratuit ouvert à&nbsp;4&nbsp;organisations.", "Entreprise <b>vérifiée par Meta</b>", "SahelVoice fait partie du programme <b>AWS&nbsp;Activate</b>."],
   flowid="fonctionnement", flowh="Nous préparons, ils répondent, vous vérifiez.", flowp="Votre équipe garde son questionnaire. Les participants gardent WhatsApp.",
   docs=["Papier", "Word", "KoBo"], poster=["Donnez votre avis", "Scannez, puis répondez par écrit ou par vocal"],
   table=[["Participant", "Réponse"], ["a41c", "Oui"], ["7c1e", "Il manquait le savon"], ["b09a", "Non"]],
@@ -89,6 +90,7 @@ T = {
           ("Water", "Where does your household's drinking water come from?", "choice", "Borehole or pump, Standpipe, Well, River or pond", "acces_eau", "Access to water: 7 questions, about 3 minutes."),
           ("Complaints", "Your message is about:", "choice", "A complaint, A suggestion, A question, A thank-you", "retour_communaute", "Feedback and complaints: 5 questions, about 2 minutes.")],
   creds=["Business verified by Meta", "Official WhatsApp API", "Works with KoBoToolbox and ODK", "SahelVoice is part of the AWS Activate programme"],
+  bar=["SahelVoice is on WhatsApp. Free pilot open to 4&nbsp;organisations.", "Business <b>verified by Meta</b>", "SahelVoice is part of the <b>AWS&nbsp;Activate</b> programme."],
   flowid="how", flowh="We prepare, they answer, you check.", flowp="Your team keeps its questionnaire. Respondents keep WhatsApp.",
   docs=["Paper", "Word", "KoBo"], poster=["Tell us what you think", "Scan, then answer in writing or by voice"],
   table=[["Respondent", "Answer"], ["a41c", "Yes"], ["7c1e", "The soap was missing"], ["b09a", "No"]],
@@ -135,7 +137,12 @@ def header(l, path):
     t = T[l]; fr = path if l == "fr" else next(a for a, b in PAIRS.items() if b == path); en = PAIRS[fr]
     sw = (f'<span aria-current="true">FR</span><a href="{en}" hreflang="en" lang="en">EN</a>' if l == "fr" else f'<a href="{fr}" hreflang="fr" lang="fr">FR</a><span aria-current="true">EN</span>')
     n = t["nav"]; cur = lambda p: ' aria-current="page"' if p == path else ""
-    return f'''<header class="top">
+    return f'''<div class="note-bar"><div class="wrap">
+  <span class="nb-pilot"><span class="dot" aria-hidden="true"></span>{t["bar"][0]}</span>
+  <span>{t["bar"][1]}</span>
+  <span>{t["bar"][2]}</span>
+</div></div>
+<header class="top">
   <div class="wrap">
     <nav aria-label="{t["navl"]}">
       <a class="brand" href="{t["home"]}">{LOGO}SahelVoice</a>
